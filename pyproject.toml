@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "belegbench"
+version = "0.3.0"
+description = "BelegBench — Benchmark für die Extraktion von Belegdaten CH · DE · AT: Rechnungen, Kassenbons, Mahnungen, Lieferscheine, E-Rechnungen (synthetisch, DE/FR/IT)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{ name = "Keyvan Hardani" }]
+keywords = ["benchmark", "invoice", "receipt", "e-invoice", "zugferd", "factur-x", "qr-bill", "swiss", "germany", "austria", "girocode", "ocr", "document-ai", "synthetic-data"]
+dependencies = [
+    "httpx>=0.27",
+    "pydantic>=2.5",
+    "pillow>=10",
+    "datasets>=2.19",
+]
+
+[project.optional-dependencies]
+belegant = ["belegant"]
+
+[project.urls]
+Homepage = "https://github.com/Keyvanhardani/belegbench"
+
+[tool.setuptools.packages.find]
+include = ["belegbench*"]

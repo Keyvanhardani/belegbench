@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Secrets / lokale Konfiguration (NIE committen)
+.env
+.env.local
+*.key
+
+# Lokale Datensatz-Kopien (der Datensatz liegt auf Hugging Face)
+belegbench/dataset/
+
+# Modell-Artefakte
+*.gguf
+*.safetensors
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+node_modules/

@@ -1,0 +1,17 @@
+{
+  "model": "belegant-4b-it",
+  "mode": "belegant",
+  "n": 35,
+  "field_em": 0.8302,
+  "hallucination_rate": 0.0,
+  "verify_catch_rate": 0.0,
+  "avg_latency": 8.254,
+  "parse_fail": 0,
+  "counts": {
+    "correct": 616,
+    "wrong": 4,
+    "missed": 122,
+    "hallucinated": 0,
+    "true_null": 28
+  }
+}

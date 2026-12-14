@@ -1,0 +1,443 @@
+{
+  "model": "Belegant-v3",
+  "mode": "verified",
+  "config": "v3-ch",
+  "n": 3115,
+  "field_em": 0.9879,
+  "hallucination_rate": 0.0039,
+  "verify_catch_rate": 0.7068,
+  "avg_latency": 61.276,
+  "parse_fail": 4,
+  "inference_errors": 0,
+  "counts": {
+    "correct": 74284,
+    "wrong": 744,
+    "missed": 163,
+    "hallucinated": 289,
+    "true_null": 74040
+  },
+  "per_field": {
+    "country": {
+      "correct": 3110,
+      "wrong": 1,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 0
+    },
+    "language": {
+      "correct": 3110,
+      "wrong": 1,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 0
+    },
+    "document_type": {
+      "correct": 3104,
+      "wrong": 7,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 0
+    },
+    "creditor.name": {
+      "correct": 3082,
+      "wrong": 29,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 0
+    },
+    "creditor.address": {
+      "correct": 3096,
+      "wrong": 15,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 0
+    },
+    "creditor.zip": {
+      "correct": 3109,
+      "wrong": 2,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 0
+    },
+    "creditor.city": {
+      "correct": 3108,
+      "wrong": 3,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 0
+    },
+    "creditor_iban": {
+      "correct": 1853,
+      "wrong": 4,
+      "missed": 4,
+      "hallucinated": 1,
+      "true_null": 1253
+    },
+    "creditor_bic": {
+      "correct": 303,
+      "wrong": 5,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 2803
+    },
+    "amount": {
+      "correct": 2976,
+      "wrong": 2,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 133
+    },
+    "currency": {
+      "correct": 2978,
+      "wrong": 0,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 133
+    },
+    "reference_type": {
+      "correct": 1978,
+      "wrong": 0,
+      "missed": 4,
+      "hallucinated": 31,
+      "true_null": 1102
+    },
+    "reference": {
+      "correct": 1078,
+      "wrong": 0,
+      "missed": 3,
+      "hallucinated": 2,
+      "true_null": 2032
+    },
+    "payment_reference": {
+      "correct": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0,
+      "true_null": 3115
+    },
+    "ultimate_debtor.name": {
+      "correct": 1954,
+      "wrong": 19,
+      "missed": 4,
+      "hallucinated": 1,
+      "true_null": 1137
+    },
+    "ultimate_debtor.zip": {
+      "correct": 1965,
+      "wrong": 8,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 1138
+    },
+    "ultimate_debtor.city": {
+      "correct": 1964,
+      "wrong": 9,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 1138
+    },
+    "debtor_vat_id": {
+      "correct": 64,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 1,
+      "true_null": 3050
+    },
+    "invoice_number": {
+      "correct": 2814,
+      "wrong": 15,
+      "missed": 5,
+      "hallucinated": 0,
+      "true_null": 281
+    },
+    "invoice_date": {
+      "correct": 3092,
+      "wrong": 19,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 0
+    },
+    "due_date": {
+      "correct": 1303,
+      "wrong": 11,
+      "missed": 18,
+      "hallucinated": 222,
+      "true_null": 1561
+    },
+    "service_date": {
+      "correct": 170,
+      "wrong": 1,
+      "missed": 1,
+      "hallucinated": 0,
+      "true_null": 2943
+    },
+    "service_period_start": {
+      "correct": 1632,
+      "wrong": 18,
+      "missed": 5,
+      "hallucinated": 1,
+      "true_null": 1459
+    },
+    "service_period_end": {
+      "correct": 1627,
+      "wrong": 23,
+      "missed": 5,
+      "hallucinated": 1,
+      "true_null": 1459
+    },
+    "supplier_vat_uid": {
+      "correct": 2626,
+      "wrong": 125,
+      "missed": 6,
+      "hallucinated": 6,
+      "true_null": 352
+    },
+    "supplier_tax_number": {
+      "correct": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0,
+      "true_null": 3115
+    },
+    "customer_number": {
+      "correct": 1054,
+      "wrong": 17,
+      "missed": 8,
+      "hallucinated": 6,
+      "true_null": 2030
+    },
+    "order_number": {
+      "correct": 1044,
+      "wrong": 33,
+      "missed": 9,
+      "hallucinated": 5,
+      "true_null": 2024
+    },
+    "subtotal": {
+      "correct": 2153,
+      "wrong": 23,
+      "missed": 6,
+      "hallucinated": 1,
+      "true_null": 932
+    },
+    "vat_total": {
+      "correct": 2500,
+      "wrong": 32,
+      "missed": 4,
+      "hallucinated": 3,
+      "true_null": 576
+    },
+    "total": {
+      "correct": 2959,
+      "wrong": 19,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 133
+    },
+    "discount_percent": {
+      "correct": 204,
+      "wrong": 0,
+      "missed": 1,
+      "hallucinated": 0,
+      "true_null": 2910
+    },
+    "discount_days": {
+      "correct": 202,
+      "wrong": 2,
+      "missed": 1,
+      "hallucinated": 0,
+      "true_null": 2910
+    },
+    "vat_note": {
+      "correct": 200,
+      "wrong": 16,
+      "missed": 2,
+      "hallucinated": 0,
+      "true_null": 2897
+    },
+    "labor_share": {
+      "correct": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 4,
+      "true_null": 3111
+    },
+    "line_item_count": {
+      "correct": 2803,
+      "wrong": 108,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 200
+    },
+    "vat_rates": {
+      "correct": 2600,
+      "wrong": 2,
+      "missed": 5,
+      "hallucinated": 2,
+      "true_null": 506
+    },
+    "transaction_time": {
+      "correct": 1000,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0,
+      "true_null": 2115
+    },
+    "payment_method": {
+      "correct": 999,
+      "wrong": 1,
+      "missed": 0,
+      "hallucinated": 0,
+      "true_null": 2115
+    },
+    "amount_tendered": {
+      "correct": 220,
+      "wrong": 0,
+      "missed": 2,
+      "hallucinated": 0,
+      "true_null": 2893
+    },
+    "change": {
+      "correct": 172,
+      "wrong": 1,
+      "missed": 1,
+      "hallucinated": 0,
+      "true_null": 2941
+    },
+    "cash_rounding": {
+      "correct": 83,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0,
+      "true_null": 3032
+    },
+    "register_id": {
+      "correct": 809,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 2,
+      "true_null": 2304
+    },
+    "tse_transaction_number": {
+      "correct": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0,
+      "true_null": 3115
+    },
+    "original_invoice_number": {
+      "correct": 200,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0,
+      "true_null": 2915
+    },
+    "advance_payments_total": {
+      "correct": 211,
+      "wrong": 17,
+      "missed": 5,
+      "hallucinated": 0,
+      "true_null": 2882
+    },
+    "reminder_fee": {
+      "correct": 153,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0,
+      "true_null": 2962
+    },
+    "line_totals": {
+      "correct": 2622,
+      "wrong": 156,
+      "missed": 4,
+      "hallucinated": 0,
+      "true_null": 333
+    }
+  },
+  "per_track": {
+    "einvoice": {
+      "n": 150,
+      "field_em": 0.9983,
+      "hallucination_rate": 0.0081,
+      "parse_fail": 0,
+      "avg_latency": 46.254,
+      "counts": {
+        "correct": 4225,
+        "wrong": 7,
+        "missed": 0,
+        "hallucinated": 24,
+        "true_null": 2944
+      }
+    },
+    "hard": {
+      "n": 300,
+      "field_em": 0.9859,
+      "hallucination_rate": 0.0056,
+      "parse_fail": 0,
+      "avg_latency": 49.338,
+      "counts": {
+        "correct": 8049,
+        "wrong": 107,
+        "missed": 8,
+        "hallucinated": 35,
+        "true_null": 6201
+      }
+    },
+    "multipage": {
+      "n": 333,
+      "field_em": 0.9889,
+      "hallucination_rate": 0.0077,
+      "parse_fail": 2,
+      "avg_latency": 215.976,
+      "counts": {
+        "correct": 9240,
+        "wrong": 46,
+        "missed": 58,
+        "hallucinated": 51,
+        "true_null": 6589
+      }
+    },
+    "newtype": {
+      "n": 666,
+      "field_em": 0.9751,
+      "hallucination_rate": 0.0043,
+      "parse_fail": 2,
+      "avg_latency": 44.122,
+      "counts": {
+        "correct": 15454,
+        "wrong": 314,
+        "missed": 81,
+        "hallucinated": 69,
+        "true_null": 16050
+      }
+    },
+    "photo": {
+      "n": 666,
+      "field_em": 0.9967,
+      "hallucination_rate": 0.0052,
+      "parse_fail": 0,
+      "avg_latency": 51.85,
+      "counts": {
+        "correct": 17105,
+        "wrong": 44,
+        "missed": 12,
+        "hallucinated": 77,
+        "true_null": 14730
+      }
+    },
+    "receipt": {
+      "n": 1000,
+      "field_em": 0.9887,
+      "hallucination_rate": 0.0012,
+      "parse_fail": 0,
+      "avg_latency": 33.299,
+      "counts": {
+        "correct": 20211,
+        "wrong": 226,
+        "missed": 4,
+        "hallucinated": 33,
+        "true_null": 27526
+      }
+    }
+  }
+}

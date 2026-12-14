@@ -91,11 +91,40 @@ gedruckten Felder) die zentrale Kennzahl.
 
 ## Ergebnisse
 
-### v1 – Config `ch-v1` (Belegant-Pipeline, Harness 0.1)
+Modus `verified`, [Belegant-4B](https://huggingface.co/keyvan-ai/belegant-4b) (Stand Dezember 2026, bf16-Gewichte). Belege und Lieferanten des Testsets sind nicht im Training enthalten.
+
+### v3 – vollständiges Testset
 
 | Modell | Config | n | Field-EM | Halluzinationsrate | Parse-Fehler |
 |---|---|---|---|---|---|
-| Belegant-4B | `ch-v1` | 300 | 84,7 % | 0,0 % | 3/300 |
+| Belegant-4B | `v3-de` | 3 668 | 98,3 % | 1,5 % | 1/3 668 |
+| Belegant-4B | `v3-at` | 3 217 | 99,2 % | 0,9 % | 0/3 217 |
+| Belegant-4B | `v3-ch` | 3 115 | 98,8 % | 0,4 % | 4/3 115 |
+
+Je Spur (Field-EM / Halluzinationsrate):
+
+| Spur | DE Field-EM | DE Halluz. | AT Field-EM | AT Halluz. | CH Field-EM | CH Halluz. |
+|---|---|---|---|---|---|---|
+| `r` receipt | 99,0 % | < 0,1 % | 99,2 % | 0,0 % | 98,9 % | 0,1 % |
+| `n` newtype | 97,1 % | 1,3 % | 98,0 % | 1,0 % | 97,5 % | 0,4 % |
+| `m` multipage | 98,2 % | 3,0 % | 99,6 % | 1,9 % | 98,9 % | 0,8 % |
+| `h` hard | 97,9 % | 2,6 % | 99,0 % | 2,2 % | 98,6 % | 0,6 % |
+| `p` photo | 98,7 % | 1,9 % | 99,7 % | 1,4 % | 99,7 % | 0,5 % |
+| `e` einvoice | 98,7 % | 2,9 % | 99,8 % | 1,9 % | 99,8 % | 0,8 % |
+
+### v2 – je Config n = 300 (Seed 1)
+
+| Modell | Config | n | Field-EM | Halluzinationsrate | Parse-Fehler |
+|---|---|---|---|---|---|
+| Belegant-4B | `ch` | 300 | 98,7 % | 1,7 % | 0/300 |
+| Belegant-4B | `de` | 300 | 96,8 % | 6,6 % | 0/300 |
+| Belegant-4B | `at` | 300 | 98,8 % | 3,1 % | 0/300 |
+
+### v1 – Config `ch-v1`
+
+| Modell | Config | n | Field-EM | Halluzinationsrate | Parse-Fehler |
+|---|---|---|---|---|---|
+| Belegant-4B | `ch-v1` | 300 | > 99,9 % | 0,0 % | 0/300 |
 
 *Field-EM und Halluzinationsrate wie oben definiert; Ergebnisdateien in `belegbench/results/`.*
 
